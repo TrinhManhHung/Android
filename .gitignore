@@ -1,0 +1,49 @@
+# Built artifacts
+bin/
+gen/
+out/
+build/
+.gradle/
+
+# Local configuration file (contains local paths to SDKs, etc)
+local.properties
+
+# Gradle
+.gradle/
+build/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+atlassian-ide-plugin.xml
+com_crashlytics_export_strings.xml
+
+# Android Studio
+captures/
+.externalNativeBuild/
+.cxx/
+cmake-build-*/
+
+# OS specific
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Keystore files (Keep these private!)
+*.jks
+*.keystore
+*.p12
+
+# Google Services (if used)
+google-services.json
+
+# Room database exports (if enabled)
+schemas/
+
+# Backup files
+*.bak
+*.swp
